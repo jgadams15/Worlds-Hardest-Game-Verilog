@@ -1,9 +1,0 @@
-Level 0: 5 enabled straight patrols matched for 1000 movement ticks.
-Level 1: 10 enabled straight patrols matched for 1000 movement ticks.
-Level 3: 12 enabled straight patrols matched for 1000 movement ticks.
-Level 4: 10 enabled straight patrols matched for 1000 movement ticks.
-Level 2: square-path mode remains enabled; square_mover.v and its tick path are unchanged by the patch.
-Level 5: the full player fits at start (13, 29) and all 4 checkpoint respawns.
-Checkpoint model: death before activation, collision rejection, safe activation, death after activation, and level reload passed.
-Level 5: 26 square patrols cover all 104 floor tiles in non-overlapping 2x2 blocks.
-Level 5: patrols step at half speed; start, checkpoint and finish remain clear.
